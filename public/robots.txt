@@ -1,0 +1,10 @@
+User's request for the contents of the file: /my-apple-like-app/my-apple-like-app/public/robots.txt
+
+User's project specification is not provided, but a standard robots.txt file for a website mimicking Apple's style can be created. 
+
+User's requested file contents:
+
+User-agent: *
+Disallow: /api/
+Disallow: /private/
+Allow: /
